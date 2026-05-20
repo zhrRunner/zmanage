@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# frontend
+zmanage-frontend/node_modules/
+zmanage-frontend/dist/
+zmanage-frontend/.env.local
+
+# backend
+zmanage-backend/target/
+zmanage-backend/.mvn/wrapper/maven-wrapper.jar
+
+# logs
+*.log
+
+# IDE
+.idea/
+.vscode/
